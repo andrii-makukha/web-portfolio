@@ -22,10 +22,10 @@ const requiredShared = [
   '80+',
   '2017–2022',
   '09/2019–02/2022',
-  '2024–2025',
+  '05/2024–03/2025',
   'https://aurum-clean.vercel.app/de/site',
   'https://github.com/andrii-makukha/Aurum',
-  'https://github.com/andrii-makukha/automobilanwendung',
+  'https://github.com/andrii-makukha/web-portfolio',
 ];
 
 for (const [locale, html] of Object.entries(pages)) {
@@ -44,7 +44,7 @@ const requiredLocaleCopy = {
     '<span>Arbeitsweise</span>',
     '<span>bleibt.</span>',
     'Gründer einer achtköpfigen Band',
-    'IN ENTWICKLUNG / 2026',
+    '08/2026–12/2026',
     'Erfahrung bleibt.',
     'Werkzeuge verändern sich.',
   ],
@@ -54,7 +54,7 @@ const requiredLocaleCopy = {
     '<span>The way I work</span>',
     '<span>remains.</span>',
     'founder of an eight-person band',
-    'IN DEVELOPMENT / 2026',
+    '08/2026–12/2026',
   ],
   ru: [
     '<span>Роли</span>',
@@ -62,7 +62,7 @@ const requiredLocaleCopy = {
     '<span>Подход</span>',
     '<span>остаётся.</span>',
     'основателем коллектива из восьми музыкантов',
-    'В РАЗРАБОТКЕ / 2026',
+    '08/2026–12/2026',
     'Опыт остаётся.',
     'Инструменты меняются.',
     '>Правовая информация<',

@@ -200,14 +200,12 @@
 }
 
 @media (max-width: 720px) {
-  .legal-nav {
-    align-items: flex-start;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
-  }
-
+  /* Impressum, Datenschutz and both languages stay on one line on phones */
   .legal-nav__links {
-    max-width: 72%;
+    flex-wrap: nowrap;
+    gap: .75rem;
+    font-size: clamp(.6rem, 2.9vw, .72rem);
+    letter-spacing: .05em;
   }
 
   .error-content {

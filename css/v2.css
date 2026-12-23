@@ -4156,3 +4156,10 @@ html {
     white-space: normal;
   }
 }
+
+/* German closing formula: keep the longest word inside the column on 320 px screens */
+@media (max-width: 340px) {
+  html[lang="de"] .ai-formula {
+    font-size: 2.9rem;
+  }
+}
